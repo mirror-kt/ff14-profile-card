@@ -11,7 +11,7 @@
     "typecheck": "cf workers types && tsc --noEmit"
   },
   "dependencies": {
-    "hono": "^4.13.26",
+    "hono": "^5.0.0",
     "linkedom": "^0.18.12"
   },
   "devDependencies": {
