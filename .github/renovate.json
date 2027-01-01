@@ -23,8 +23,8 @@
       "groupName": "vite"
     },
     {
-      "description": "Cloudflare Workers CLI and runtime types",
-      "matchPackageNames": ["wrangler", "@cloudflare/**"],
+      "description": "Cloudflare CLI and Vite plugin",
+      "matchPackageNames": ["cf", "@cloudflare/**"],
       "groupName": "cloudflare workers"
     },
     {
