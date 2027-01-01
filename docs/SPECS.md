@@ -207,5 +207,5 @@ SPA と Worker を pnpm workspaces で 1 リポジトリ管理する。
 
 - SPA: **Cloudflare Pages**
 - プロキシ Worker: **Cloudflare Workers**
-- いずれも `wrangler` で管理し、GitHub Actions で main ブランチへのマージ時に自動デプロイする
+- いずれも `cf` CLI で管理し、GitHub Actions で main ブランチへのマージ時に自動デプロイする
 - 同一ドメイン (例: `<project>.pages.dev` 配下に Pages Functions/Workers Routes で API を生やす) にまとめて CORS 設定を簡素化することを推奨

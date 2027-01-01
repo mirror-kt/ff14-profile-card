@@ -2,7 +2,7 @@ import { ofetch } from "ofetch";
 
 // The web app and the API are served from the same Worker, so the API always
 // lives under `/api` on the same origin. In dev, Vite proxies `/api` to the
-// local `wrangler dev` instance (see vite.config.ts).
+// local `cf dev` instance (see vite.config.ts).
 const API_BASE = "/api";
 
 export type CharacterData = {
