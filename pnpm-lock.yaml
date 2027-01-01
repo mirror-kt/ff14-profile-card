@@ -192,7 +192,7 @@ importers:
   apps/proxy:
     dependencies:
       hono:
-        specifier: ^4.13.7
+        specifier: ^4.13.26
         version: 4.13.26
       linkedom:
         specifier: ^0.18.12
