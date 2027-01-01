@@ -1,11 +1,5 @@
 export type JobRole =
-  | "tank"
-  | "healer"
-  | "melee"
-  | "ranged"
-  | "caster"
-  | "gatherer"
-  | "crafter";
+  "tank" | "healer" | "melee" | "ranged" | "caster" | "gatherer" | "crafter";
 
 export type Job = {
   name: string;
