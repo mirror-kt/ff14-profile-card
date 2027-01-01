@@ -14,7 +14,7 @@
     "ofetch": "^1.4.1",
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
-    "react-easy-crop": "^6.2.2",
+    "react-easy-crop": "^6.3.0",
     "satori": "^0.56.0"
   },
   "devDependencies": {
