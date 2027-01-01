@@ -5,5 +5,38 @@
     "local>mirror-kt/renovate-config:pnpm-nodeversion",
     "customManagers:biomeVersions"
   ],
-  "rangeStrategy": "pin"
+  "rangeStrategy": "pin",
+  "packageRules": [
+    {
+      "description": "Biome CLI and the action that installs it in CI",
+      "matchPackageNames": ["@biomejs/**", "biomejs/**"],
+      "groupName": "biome"
+    },
+    {
+      "description": "Vite and its plugins, including Tailwind CSS which runs as a Vite plugin",
+      "matchPackageNames": [
+        "vite",
+        "@vitejs/**",
+        "tailwindcss",
+        "@tailwindcss/**"
+      ],
+      "groupName": "vite"
+    },
+    {
+      "description": "Cloudflare Workers CLI and runtime types",
+      "matchPackageNames": ["wrangler", "@cloudflare/**"],
+      "groupName": "cloudflare workers"
+    },
+    {
+      "description": "Card image rendering pipeline (JSX -> SVG -> PNG)",
+      "matchPackageNames": ["satori", "@resvg/**"],
+      "groupName": "image rendering"
+    },
+    {
+      "description": "Keep range pinning in a single PR instead of splitting it across the groups above",
+      "matchUpdateTypes": ["pin"],
+      "groupName": "Pin Dependencies",
+      "groupSlug": "pin-dependencies"
+    }
+  ]
 }
