@@ -15,7 +15,7 @@
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
     "react-easy-crop": "^6.3.0",
-    "satori": "^0.56.0"
+    "satori": "^0.67.0"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.0",
